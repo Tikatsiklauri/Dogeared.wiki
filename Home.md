@@ -6,4 +6,4 @@ Welcome to the Dogeared wiki!
 * [Schema](https://github.com/Tikatsiklauri/Dogeared/wiki/Schema)
 * [Sample State](https://github.com/Tikatsiklauri/Dogeared/wiki/Sample-State)
 * [Frontend Routes](https://github.com/Tikatsiklauri/Dogeared/wiki/Frontend-Routes)
-* [Backend Routes](https://github.com/Tikatsiklauri/Goodreads/wiki/Backend-Routes)
+* [Backend Routes](https://github.com/Tikatsiklauri/Dogeared/wiki/Backend-Routes)
